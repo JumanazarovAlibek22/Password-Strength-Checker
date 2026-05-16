@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parol Kuchini Tekshirgich | Password Strength Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>
+        <span>🔐</span> Parol Kuchini Tekshirgich
+    </h1>
+    <div class="sub">Parolingiz qanchalik xavfsiz? Jonli tahlil</div>
+
+    <div class="input-group">
+        <div class="password-field">
+            <input type="password" id="passwordInput" placeholder="Parolingizni kiriting..." autocomplete="off">
+            <button class="toggle-eye" id="toggleEye" type="button">👁️</button>
+        </div>
+    </div>
+
+    <div class="strength-meter">
+        <div class="strength-bar">
+            <div class="bar"><div class="bar-fill" id="bar1"></div></div>
+            <div class="bar"><div class="bar-fill" id="bar2"></div></div>
+            <div class="bar"><div class="bar-fill" id="bar3"></div></div>
+            <div class="bar"><div class="bar-fill" id="bar4"></div></div>
+        </div>
+        <div class="strength-text" id="strengthLabel">⚡ Parol kiriting</div>
+    </div>
+
+    <div class="criteria">
+        <div class="criteria-title">
+            <span>📋</span> Xavfsizlik mezonlari
+        </div>
+        <div class="criteria-list">
+            <div class="criterion" id="lengthCrit">
+                <span class="check-icon" id="lengthIcon">❌</span>
+                <span>Kamida 8 belgi</span>
+            </div>
+            <div class="criterion" id="lowerCrit">
+                <span class="check-icon" id="lowerIcon">❌</span>
+                <span>Kichik harf (a-z)</span>
+            </div>
+            <div class="criterion" id="upperCrit">
+                <span class="check-icon" id="upperIcon">❌</span>
+                <span>Katta harf (A-Z)</span>
+            </div>
+            <div class="criterion" id="digitCrit">
+                <span class="check-icon" id="digitIcon">❌</span>
+                <span>Raqam (0-9)</span>
+            </div>
+            <div class="criterion" id="specialCrit">
+                <span class="check-icon" id="specialIcon">❌</span>
+                <span>Maxsus belgi (!@#$%^&*()_+-=[]{};:'",.<>/?`~)</span>
+            </div>
+        </div>
+    </div>
+    <div class="password-hint">
+        💡 Maslahat: katta-kichik harflar, raqam va maxsus belgilarni qo‘shing
+    </div>
+    <footer>⚡ Parol hech qayerda saqlanmaydi | Jonli tahlil</footer>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
